@@ -1,3 +1,10 @@
+---
+title: "NLP unit @ILLC"
+permalink: /illc-nlpunit/
+layout: single
+author_profile: true
+---
+
 ## People
 
 ### Ivan Titov
