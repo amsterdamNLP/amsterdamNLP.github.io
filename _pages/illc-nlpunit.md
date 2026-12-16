@@ -58,9 +58,9 @@ Ana Lucic is Assistant Professor in AI with a joint appointment at the ILLC and 
 ### Martha Lewis
 <img src="https://marthaflinderslewis.github.io/images/mugshot2024.jpg" alt="Martha Lewis" width="140" align="right">
 
-**Links:** [Personal page](https://marthaflinderslewis.github.io/) · [UvA profile](https://www.uva.nl/profiel/m.a.f.lewis)
+**Links:** [Personal page](https://marthaflinderslewis.github.io/) · [CALM Lab](https://sites.google.com/view/calm-lab) · [UvA profile](https://www.uva.nl/profiel/m.a.f.lewis)
 
-Martha Lewis is Assistant Professor of Neurosymbolic AI at the ILLC, where she was appointed MacGillavry Fellow in 2024. Her research asks how humans combine concepts to form new ones and how to build similar abilities into AI models, using compositional distributional semantics, conceptual spaces, category theory and quantum-inspired models. She received her PhD from the University of Bristol and was then a postdoc in Oxford's Quantum Group, where she worked on compositional explanations of concept combination. She later held an NWO Veni fellowship at the ILLC and was a Lecturer at the University of Bristol before returning to Amsterdam. Her recent work tests compositional generalisation and systematicity in language, vision-language and diffusion models. It also covers metaphor understanding (with Katia Shutova), negation, analogy, and bias control in embeddings. In 2027, she will lead a NIAS-Lorentz Theme Group fellow on neurosymbolic models of analogy.
+Martha Lewis is Assistant Professor at the ILLC. She was previously a Lecturer in the School of Engineering Mathematics and Technology at the University of Bristol, and completed postdocs at the ILLC at the University of Amsterdam, funded by a Veni fellowship, and in the Quantum Group in the Department of Computer Science, University of Oxford. She did her PhD at the University of Bristol, in the Bristol Centre for Complexity Sciences. She is a member of ELLIS and a Fellow of the Netherlands Institute for Advanced Study. Martha’s interests are in compositional approaches to understanding language and reasoning, through multidisciplinary approaches.
 
 ### Raquel G. Alhama
 <img src="https://avatars.githubusercontent.com/u/7740432?s=400&u=1608ed5ea39472988c8cd29c7265a8c6d762f622&v=4" alt="Raquel G. Alhama" width="140" align="right">
